@@ -4,8 +4,6 @@ End-to-end customer shopping behavior analysis of 3,900 transactions using Pytho
 
 An end-to-end data analytics project that uses **Python, PostgreSQL and Power BI** to analyze customer shopping behavior and turn the findings into business recommendations.
 
-![Dashboard Preview](dashboard/dashboard.png)
-
 ---
 
 ## Overview
@@ -62,7 +60,7 @@ Answered 10 key business questions:
 9. **Repeat buyers and subscriptions:** are customers with more than 5 purchases more likely to subscribe?
 10. **Revenue by age group:** total revenue contribution of each age group
 
-All queries are in [`queries.sql`](queries.sql).
+All queries are in [`customer_behavior_analysis.sql`](customer_behavior_analysis.sql).
 
 ### 3. Dashboard (Power BI)
 Built an interactive dashboard to present the insights visually.
@@ -77,7 +75,7 @@ The Power BI dashboard includes:
 - **Charts:** customers by subscription status, revenue by category, sales by category, revenue by age group, sales by age group
 - **Filters:** subscription status, gender, category, shipping type
 
-File: [`dashboard/customer_behavior_dashboard.pbix`](dashboard/customer_behavior_dashboard.pbix) (open with Power BI Desktop)
+File: [`Customer_Behavior_Dashboard-.pbix`](Customer_Behavior_Dashboard-.pbix) (open with Power BI Desktop)
 
 ---
 
@@ -95,15 +93,15 @@ File: [`dashboard/customer_behavior_dashboard.pbix`](dashboard/customer_behavior
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/customer-behavior-analytics.git
+   git clone https://github.com/Kaavyashetty/customer_behavior_analysis.git
    ```
 2. Install the required libraries:
    ```bash
    pip install pandas sqlalchemy psycopg2-binary jupyter
    ```
-3. Open `customer_behavior.ipynb` in Jupyter and run all cells. Replace `YOUR_PASSWORD` with your own PostgreSQL password.
-4. Run the SQL queries in `queries.sql` in PostgreSQL.
-5. Open the `.pbix` file in Power BI Desktop, or view `dashboard.png`.
+3. Open `customer_shopping_behavior.ipynb` in Jupyter and run all cells. Replace `YOUR_PASSWORD` with your own PostgreSQL password.
+4. Run the SQL queries in `customer_behavior_analysis.sql` in PostgreSQL.
+5. Open the `.pbix` file in Power BI Desktop.
 
 ---
 
@@ -111,17 +109,16 @@ File: [`dashboard/customer_behavior_dashboard.pbix`](dashboard/customer_behavior
 
 ```
 ├── README.md
-├── customer_behavior.ipynb
-├── queries.sql
-└── dashboard/
-    ├── customer_behavior_dashboard.pbix
-    └── dashboard.png
+├── LICENSE
+├── customer_shopping_behavior.ipynb
+├── customer_behavior_analysis.sql
+├── customer_shopping_behavior.csv
+└── Customer_Behavior_Dashboard-.pbix
 ```
 
 ---
 
 ## Author
 
-**YOUR NAME**
-MSc Business Analytics, University of Greenwich
-[LinkedIn](https://linkedin.com/in/your-profile) | [GitHub](https://github.com/your-username)
+Kaavya Shetty
+[LinkedIn](www.linkedin.com/in/kaavya-shetty-83b8793b5) | [GitHub](https://github.com/Kaavyashetty)
